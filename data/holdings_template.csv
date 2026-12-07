@@ -1,0 +1,3 @@
+ticker,name,sector,asset_class,quantity,avg_price,purchase_date,avg_daily_volume,price_override
+ABC,Example Co,IT,Equity,100,250.50,2024-03-15,1500000,
+XYZ,Another Co,Financials,Equity,200,98.20,2023-11-02,900000,

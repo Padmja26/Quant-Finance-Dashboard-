@@ -1,0 +1,15 @@
+ticker,name,sector,asset_class,quantity,avg_price,purchase_date,avg_daily_volume
+AURM,Aurum Infotech,IT,Equity,552,2214.39,2025-03-03,2466544
+NVTX,Novatrix Systems,IT,Equity,482,3540.23,2022-09-16,2074232
+CYBX,Cybex Digital,IT,Equity,438,1370.21,2025-01-03,915882
+BNKA,Bharat Mercantile Bank,Financials,Equity,387,1928.69,2022-11-08,2191748
+CRDT,Crestline Finance,Financials,Equity,476,1244.37,2025-08-26,2270305
+HRZN,Horizon Capital,Financials,Equity,295,1664.77,2023-10-13,3197679
+ANVL,Anvil Insurance,Financials,Equity,741,1151.71,2023-06-30,2923540
+PETR,Petrolux Energy,Energy,Equity,270,1933.25,2026-07-21,3085731
+GRDX,Gridex Power,Utilities,Equity,627,324.44,2026-01-09,1114719
+FMCG,Everfresh Consumer,Consumer,Equity,108,3204.72,2023-04-12,1393501
+RTLX,Retailix,Consumer,Equity,117,5502.99,2022-10-13,858201
+PHRM,Meridian Pharma,Healthcare,Equity,341,1051.08,2023-02-09,3602785
+BLDR,Bastion Engineering,Industrials,Equity,86,6564.57,2023-01-19,60000
+STLM,Steelmark Metals,Materials,Equity,2567,56.69,2025-02-07,446506
